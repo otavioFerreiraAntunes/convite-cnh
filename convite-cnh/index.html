@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convite · 18 anos · Habilitação para a Maioridade</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  ============================================================
+  ✏️  EDITE AQUI: todas as informações do convite estão neste
+  bloco. É só trocar os textos entre as tags.
+  ============================================================
+-->
+<main class="cnh" id="cnh">
+
+  <header class="topo">
+    <div class="brasao">★</div>
+    <div class="titulo">
+      <small>REPÚBLICA FEDERATIVA DO BRASIL</small>
+      <strong>CARTEIRA NACIONAL DE FESTA</strong>
+      <small>Habilitação para a maioridade</small>
+    </div>
+    <div class="categoria">
+      <span>JAN</span>
+      <b>10</b>
+    </div>
+  </header>
+
+  <section class="corpo">
+
+    <div class="foto">
+      <!-- Para usar sua foto: coloque foto.jpg na pasta e troque a linha abaixo por <img src="foto.jpg" alt="Foto"> -->
+      <img src="../assets/foto.jpg" alt="Foto">
+    </div>
+
+    <div class="dados">
+
+      <div class="campo">
+        <label>2 · DATA DA FESTA</label>
+        <p>10/01/2027</p>
+      </div>
+
+      <div class="campo">
+        <label>3 · HORÁRIO</label>
+        <p>11:30</p>
+      </div>
+
+      <div class="campo largo">
+        <label>4 · LOCAL</label>
+        <p>Nome do Local — Rua Exemplo, 123, Sumaré/SP</p>
+      </div>
+
+      <div class="campo">
+        <label>5 · OBSERVAÇÃO</label>
+        <p>Levar traje de Banho</p>
+      </div>
+
+      <div class="campo">
+        <label>6 · CONFIRMAR ATÉ</label>
+        <p>29/12/2026</p>
+      </div>
+
+
+
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <div class="assinatura">
+      <span>Otavio F.</span>
+    </div>
+
+    <form class="confirmacao" id="form-confirmar" data-whatsapp="19982310381" novalidate>
+      <label for="nome-confirmacao">Seu nome</label>
+      <div class="confirmacao-controles">
+        <input
+          type="text"
+          id="nome-confirmacao"
+          name="nome"
+          placeholder="Digite seu nome"
+          autocomplete="name"
+          required
+          aria-describedby="erro-confirmacao">
+        <button class="botao" id="btn-confirmar" type="submit">
+          Confirmar presença
+        </button>
+      </div>
+      <small class="erro-confirmacao" id="erro-confirmacao" aria-live="polite"></small>
+    </form>
+  </footer>
+
+ 
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
