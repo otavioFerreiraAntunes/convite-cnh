@@ -69,9 +69,11 @@
   </section>
 
   <footer class="rodape">
-    <div class="assinatura">
-      <span>Otavio F.</span>
-    </div>
+    <p class="pix-convite">Não sabe o que me dar? Se quiser, pode ajudar com um PIX para tirar minha habilitação.</p>
+
+    <button class="botao botao-pix" id="btn-abrir-pix" type="button">
+      Fazer um PIX
+    </button>
 
     <form class="confirmacao" id="form-confirmar" data-whatsapp="19982310381" novalidate>
       <label for="nome-confirmacao">Seu nome</label>
@@ -92,7 +94,26 @@
     </form>
   </footer>
 
- 
+  <!--
+  Para usar seu QR Code: coloque a imagem na pasta como "pix-qrcode.png"
+  e troque "pix-qrcode.svg" por "pix-qrcode.png" abaixo.
+-->
+<div class="pix-modal" id="pix-modal" role="dialog" aria-modal="true" aria-labelledby="pix-titulo" hidden>
+  <div class="pix-modal-fundo" data-fechar-pix></div>
+  <div class="pix-card">
+    <button class="pix-fechar" type="button" data-fechar-pix aria-label="Fechar">×</button>
+    <small>PRESENTE OPCIONAL</small>
+    <h2 id="pix-titulo">Caso não saiba o que me dar, ajuda na minha Habilitação</h2>
+    <p>Aponte a câmera do celular ou escaneie o QR Code abaixo.</p>
+    <img class="pix-qrcode" src="pix.jpg" alt="QR Code PIX">
+
+    <!-- Opcional: coloque sua chave PIX no atributo data-pix abaixo. -->
+    <button class="pix-copiar" id="btn-copiar-pix" type="button" data-pix="474.493.158-82" hidden>
+      Copiar chave PIX
+    </button>
+    <small class="pix-mensagem" id="pix-mensagem" aria-live="polite"></small>
+  </div>
+</div>
 
 </main>
 
