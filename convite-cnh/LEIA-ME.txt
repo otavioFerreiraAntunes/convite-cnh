@@ -1,6 +1,0 @@
-COMO EDITAR
-- Textos (nome, data, hora, local...): abra index.html e troque os textos dentro do bloco <main class="cnh">.
-- Foto: coloque "foto.jpg" nesta pasta e troque a linha .foto-placeholder por <img src="foto.jpg" alt="Foto">.
-- WhatsApp: no botão "Confirmar presença", troque 5511999999999 pelo seu número (55 + DDD + número).
-- Cores: topo do style.css (bloco :root).
-Para ver: abra index.html no navegador ou use a extensão Live Server no VS Code.
